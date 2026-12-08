@@ -1,0 +1,293 @@
+Sw2#show running-config
+Building configuration...
+
+Current configuration : 4034 bytes
+!
+! Last configuration change at 20:47:22 UTC Tue Dec 8 2026
+!
+version 15.1
+service timestamps debug datetime msec
+service timestamps log datetime msec
+no service password-encryption
+service compress-config
+!
+hostname Sw2
+!
+boot-start-marker
+boot-end-marker
+!
+!
+logging discriminator EXCESS severity drops 6 msg-body drops EXCESSCOLL
+logging buffered 50000
+logging console discriminator EXCESS
+!
+no aaa new-model
+no ip icmp rate-limit unreachable
+!
+ip cef
+!
+!
+no ip domain-lookup
+no ipv6 cef
+ipv6 multicast rpf use-bgp
+spanning-tree mode pvst
+spanning-tree extend system-id
+!
+!
+!
+!
+!
+!
+vlan internal allocation policy ascending
+!
+ip tcp synwait-time 5
+!
+!
+!
+!
+interface Port-channel1
+ switchport
+ switchport trunk encapsulation dot1q
+ switchport trunk native vlan 999
+ switchport trunk allowed vlan 10,20,99,999
+ switchport mode trunk
+!
+interface Ethernet0/0
+ switchport trunk encapsulation dot1q
+ switchport trunk native vlan 999
+ switchport trunk allowed vlan 10,20,99,999
+ switchport mode trunk
+ duplex auto
+ channel-protocol lacp
+ channel-group 1 mode passive
+!
+interface Ethernet0/1
+ switchport trunk encapsulation dot1q
+ switchport trunk native vlan 999
+ switchport trunk allowed vlan 10,20,99,999
+ switchport mode trunk
+ duplex auto
+ channel-protocol lacp
+ channel-group 1 mode passive
+!
+interface Ethernet0/2
+ switchport access vlan 10
+ switchport mode access
+ duplex auto
+!
+interface Ethernet0/3
+ switchport access vlan 20
+ switchport mode access
+ duplex auto
+!
+interface Ethernet1/0
+ duplex auto
+!
+interface Ethernet1/1
+ duplex auto
+!
+interface Ethernet1/2
+ duplex auto
+!
+interface Ethernet1/3
+ duplex auto
+!
+interface Ethernet2/0
+ duplex auto
+!
+interface Ethernet2/1
+ duplex auto
+!
+interface Ethernet2/2
+ duplex auto
+!
+interface Ethernet2/3
+ duplex auto
+!
+interface Ethernet3/0
+ duplex auto
+!
+interface Ethernet3/1
+ duplex auto
+!
+interface Ethernet3/2
+ duplex auto
+!
+interface Ethernet3/3
+ duplex auto
+!
+interface Ethernet4/0
+ duplex auto
+!
+interface Ethernet4/1
+ duplex auto
+!
+interface Ethernet4/2
+ duplex auto
+!
+interface Ethernet4/3
+ duplex auto
+!
+interface Ethernet5/0
+ duplex auto
+!
+interface Ethernet5/1
+ duplex auto
+!
+interface Ethernet5/2
+ duplex auto
+!
+interface Ethernet5/3
+ duplex auto
+!
+interface Ethernet6/0
+ duplex auto
+!
+interface Ethernet6/1
+ duplex auto
+!
+interface Ethernet6/2
+ duplex auto
+!
+interface Ethernet6/3
+ duplex auto
+!
+interface Ethernet7/0
+ duplex auto
+!
+interface Ethernet7/1
+ duplex auto
+!
+interface Ethernet7/2
+ duplex auto
+!
+interface Ethernet7/3
+ duplex auto
+!
+interface Ethernet8/0
+ duplex auto
+!
+interface Ethernet8/1
+ duplex auto
+!
+interface Ethernet8/2
+ duplex auto
+!
+interface Ethernet8/3
+ duplex auto
+!
+interface Ethernet9/0
+ duplex auto
+!
+interface Ethernet9/1
+ duplex auto
+!
+interface Ethernet9/2
+ duplex auto
+!
+interface Ethernet9/3
+ duplex auto
+!
+interface Ethernet10/0
+ duplex auto
+!
+interface Ethernet10/1
+ duplex auto
+!
+interface Ethernet10/2
+ duplex auto
+!
+interface Ethernet10/3
+ duplex auto
+!
+interface Ethernet11/0
+ duplex auto
+!
+interface Ethernet11/1
+ duplex auto
+!
+interface Ethernet11/2
+ duplex auto
+!
+interface Ethernet11/3
+ duplex auto
+!
+interface Ethernet12/0
+ duplex auto
+!
+interface Ethernet12/1
+ duplex auto
+!
+interface Ethernet12/2
+ duplex auto
+!
+interface Ethernet12/3
+ duplex auto
+!
+interface Ethernet13/0
+ duplex auto
+!
+interface Ethernet13/1
+ duplex auto
+!
+interface Ethernet13/2
+ duplex auto
+!
+interface Ethernet13/3
+ duplex auto
+!
+interface Ethernet14/0
+ duplex auto
+!
+interface Ethernet14/1
+ duplex auto
+!
+interface Ethernet14/2
+ duplex auto
+!
+interface Ethernet14/3
+ duplex auto
+!
+interface Ethernet15/0
+ duplex auto
+!
+interface Ethernet15/1
+ duplex auto
+!
+interface Ethernet15/2
+ duplex auto
+!
+interface Ethernet15/3
+ duplex auto
+!
+interface Vlan1
+ no ip address
+ shutdown
+!
+interface Vlan99
+ ip address 192.168.99.112 255.255.255.0
+!
+!
+!
+no ip http server
+!
+!
+!
+!
+control-plane
+!
+!
+line con 0
+ exec-timeout 0 0
+ privilege level 15
+ logging synchronous
+line aux 0
+ exec-timeout 0 0
+ privilege level 15
+ logging synchronous
+line vty 0 4
+ login
+!
+end
+
+Sw2#
