@@ -1,69 +1,59 @@
 # Network Engineering Labs
 
-## About This Repository
+Hands-on networking labs using GNS3, focused on network configuration, troubleshooting, routing, switching, security, and continuous professional development.
 
-This repository contains hands-on networking labs designed to strengthen my practical skills as a Cisco Certified Network Associate (CCNA) and aspiring Network Engineer.
+**Author:** Bienvenido Martínez | Cisco Certified Network Associate (CCNA)
 
-Each lab simulates real-world enterprise networking scenarios, focusing on network implementation, configuration, troubleshooting, validation, and technical documentation.
+## About this repository
 
-## Training Methodology
+This portfolio documents practical networking exercises designed to simulate real-world infrastructure requirements and technical support scenarios. Its purpose is to strengthen the skills required for network engineering, infrastructure administration, and network security roles.
 
-- Independent implementation using previously acquired networking knowledge.
-- No external tutorials, documentation, or AI assistance during implementation.
-- Cisco IOS built-in contextual help is permitted.
-- Enterprise-style technical requirements and work orders.
-- Independent troubleshooting and problem-solving.
-- Post-implementation technical review, validation, and supporting evidence.
+## Lab index
 
-## Lab Portfolio
+| Lab | Title | Technologies and skills |
+|---|---|---|
+| 001 | OSPF & DHCP | Dynamic routing, IPv4 addressing, DHCP, connectivity verification |
+| 002 | VLANs, EtherChannel & Inter-VLAN Routing | VLAN segmentation, 802.1Q trunking, LACP, router-on-a-stick, OSPF |
+| 003 | Static Routing, NAT/PAT, ACLs & SSH | Static and default routes, NAT overload, extended IPv4 ACLs, secure remote management |
+| 004 | Rapid PVST+ & Layer 2 Security | Redundant switching, root bridge priorities, PortFast, BPDU Guard, Port Security, sticky MAC learning, unused-port hardening |
 
-| Lab | Project | Technologies | Status |
-|---|---|---|---|
-| 001 | OSPF & DHCP | OSPF, DHCP, IPv4 Routing | Completed |
-| 002 | VLANs, LACP & Inter-VLAN Routing | VLANs, 802.1Q, EtherChannel, LACP, Router-on-a-Stick | Implemented — Validation in progress |
+Explore the [GNS3 lab directory](./Gns3) for individual lab documentation, configurations, topology diagrams, and available validation screenshots.
 
-## Technical Skills
+## Learning methodology
 
-- IPv4 Addressing and Subnetting
-- Network Switching and VLAN Configuration
-- IEEE 802.1Q Trunking and Inter-VLAN Routing
-- EtherChannel and LACP
-- Dynamic Routing with OSPF
-- DHCP Configuration
-- Network Troubleshooting and Infrastructure Documentation
+- Work from defined technical requirements and simulated enterprise scenarios.
+- Perform initial configuration and troubleshooting independently, using Cisco IOS built-in help and diagnostic tools rather than external technical assistance.
+- Verify network behavior and investigate configuration errors.
+- Review findings, implement corrections, and document lessons learned.
+- Distinguish completed implementations from tests that still require validation or supporting evidence.
 
-## Tools and Platforms
+## Technical competencies
+
+- **Routing:** IPv4 addressing, static routing, default routes, OSPF and NAT/PAT.
+- **Switching:** VLANs, 802.1Q trunks, EtherChannel (LACP), inter-VLAN routing and Rapid PVST+.
+- **Network security:** Extended ACLs, SSH, BPDU Guard, Port Security, sticky MAC addresses and parking-lot VLANs.
+- **Network services:** DHCP and management connectivity.
+- **Troubleshooting:** Connectivity testing, routing and switching diagnostics, security violation identification and interface recovery.
+
+## Tools and environment
 
 - GNS3
-- Cisco IOS
-- Cisco Layer 2 Switches
-- Virtual PC Simulator (VPCS)
-- GitHub
+- Cisco IOS virtual routers and switches
+- Virtual PCs (VPCS)
+- GitHub for technical documentation and version control
 
-## Repository Structure
+## Featured troubleshooting scenario
 
-```text
-Network-Engineering-Labs/
-├── README.md
-└── Gns3/
-    ├── Lab 001-OSPF-DHCP/
-    └── Lab 002-VLANs-LACP-InterVLAN/
-```
+In Lab 004, an additional switch was temporarily connected to a BPDU Guard-protected access port. The port entered the `err-disabled` state. The violation was diagnosed, the unauthorized switch was removed, and the interface was manually recovered. The lab also includes a redundant Layer 2 topology and verification of Spanning Tree port roles and alternate paths.
 
-Each lab contains technical documentation, device configurations, network topology diagrams, and verification evidence.
+## Documentation and progress
 
-## Professional Objectives
+This repository is an ongoing learning portfolio. Individual lab READMEs describe the scope, implementation, available evidence, and any outstanding validation. Lab 004 uses a representative sample of unused interfaces for port hardening; production deployments should secure all unused ports.
 
-The purpose of this portfolio is to bridge the gap between networking certification and practical enterprise experience, developing skills for roles such as Junior Network Engineer, Junior Network Administrator, Network Infrastructure Technician, and Network Support Engineer.
+## Professional development
 
-## Certification
+My goal is to apply my CCNA knowledge and previous technical support experience to practical network engineering, infrastructure administration, and cybersecurity challenges. New labs will be added as I continue developing and validating these skills.
 
-Cisco Certified Network Associate (CCNA)
+---
 
-## Author
-
-Bienvenido Martínez
-
-CCNA Certified | Network Engineering | Infrastructure | Troubleshooting
-
-This repository is continuously updated with new practical networking scenarios.
+**Repository:** [Network-Engineering-Labs](https://github.com/bnuneznova-oss/Network-Engineering-Labs)
